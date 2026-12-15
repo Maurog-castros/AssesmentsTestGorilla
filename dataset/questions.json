@@ -1,0 +1,512 @@
+[
+  {
+    "id": "Q-001",
+    "category": "aws",
+    "subcategory": "RDS",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué servicio permite administrar una clave propia para cifrar una instancia RDS?",
+    "options": [
+      "IAM",
+      "KMS",
+      "Route 53",
+      "CloudWatch"
+    ],
+    "correct_answer": 1,
+    "explanation": "KMS administra claves que RDS utiliza para cifrado en reposo.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-002",
+    "category": "aws",
+    "subcategory": "S3",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué configuración permite replicar objetos nuevos a un bucket de otra región?",
+    "options": [
+      "Versionado y replicación CRR",
+      "CloudFront",
+      "Política de expiración",
+      "Transfer Acceleration"
+    ],
+    "correct_answer": 0,
+    "explanation": "CRR requiere versionado en ambos buckets y permisos de replicación.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-003",
+    "category": "aws",
+    "subcategory": "IAM",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Cómo conceder acceso temporal a una aplicación ECS?",
+    "options": [
+      "Clave raíz",
+      "Rol IAM de tarea",
+      "Usuario compartido",
+      "Clave incrustada"
+    ],
+    "correct_answer": 1,
+    "explanation": "El rol de tarea proporciona credenciales temporales a la aplicación.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-004",
+    "category": "aws",
+    "subcategory": "Networking",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué componente distribuye solicitudes HTTP según rutas?",
+    "options": [
+      "NAT Gateway",
+      "EBS",
+      "Application Load Balancer",
+      "IAM"
+    ],
+    "correct_answer": 2,
+    "explanation": "ALB opera en capa 7 y admite reglas por ruta.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-005",
+    "category": "aws",
+    "subcategory": "Security",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué servicio filtra solicitudes web según reglas HTTP?",
+    "options": [
+      "AWS Config",
+      "AWS WAF",
+      "AWS Backup",
+      "Amazon EBS"
+    ],
+    "correct_answer": 1,
+    "explanation": "WAF aplica reglas de inspección a solicitudes web.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-006",
+    "category": "devops",
+    "subcategory": "CI/CD",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué práctica reduce diferencias entre QA y producción?",
+    "options": [
+      "Reconstruir por ambiente",
+      "Promover el mismo artefacto inmutable",
+      "Editar binarios manualmente",
+      "Desactivar pruebas"
+    ],
+    "correct_answer": 1,
+    "explanation": "Promover el mismo artefacto reduce divergencias de compilación.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-007",
+    "category": "devops",
+    "subcategory": "IaC",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué ventaja aporta mantener infraestructura declarada en Git?",
+    "options": [
+      "Elimina toda falla",
+      "Auditoría y revisión de cambios",
+      "Evita permisos",
+      "Garantiza costo cero"
+    ],
+    "correct_answer": 1,
+    "explanation": "Git permite revisar, rastrear y versionar cambios de infraestructura.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-008",
+    "category": "devops",
+    "subcategory": "Deployment",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué técnica permite dirigir tráfico gradualmente a una versión nueva?",
+    "options": [
+      "Canary",
+      "Big bang",
+      "Rebase",
+      "Squash"
+    ],
+    "correct_answer": 0,
+    "explanation": "Canary limita inicialmente la exposición de una nueva versión.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-009",
+    "category": "devops",
+    "subcategory": "Observability",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué señal mide la proporción de solicitudes exitosas?",
+    "options": [
+      "SLI de disponibilidad",
+      "Número de ramas",
+      "Tamaño del repositorio",
+      "Cantidad de despliegues"
+    ],
+    "correct_answer": 0,
+    "explanation": "Un SLI mide el comportamiento observado del servicio.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-010",
+    "category": "linux",
+    "subcategory": "DNS",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué comando consulta registros DNS explícitamente?",
+    "options": [
+      "chmod",
+      "dig",
+      "kill",
+      "tar"
+    ],
+    "correct_answer": 1,
+    "explanation": "dig permite consultar servidores y tipos de registro DNS.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-011",
+    "category": "linux",
+    "subcategory": "Diagnostics",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué comando muestra mensajes del búfer del kernel?",
+    "options": [
+      "pwd",
+      "mkdir",
+      "dmesg",
+      "whoami"
+    ],
+    "correct_answer": 2,
+    "explanation": "dmesg muestra mensajes del kernel, sujeto a permisos.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-012",
+    "category": "linux",
+    "subcategory": "Permissions",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué permiso numérico concede lectura y escritura al propietario, sin acceso a otros?",
+    "options": [
+      "777",
+      "644",
+      "600",
+      "755"
+    ],
+    "correct_answer": 2,
+    "explanation": "6 representa lectura y escritura; los ceros niegan permisos a grupo y otros.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-013",
+    "category": "git",
+    "subcategory": "Branches",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué comando crea una rama y cambia a ella?",
+    "options": [
+      "git switch -c feature/api",
+      "git status",
+      "git fetch",
+      "git log"
+    ],
+    "correct_answer": 0,
+    "explanation": "switch -c crea y selecciona la nueva rama.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-014",
+    "category": "git",
+    "subcategory": "Working tree",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué comando muestra cambios preparados y no preparados?",
+    "options": [
+      "git push",
+      "git status",
+      "git clone",
+      "git tag"
+    ],
+    "correct_answer": 1,
+    "explanation": "git status describe el estado del árbol de trabajo y del índice.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-015",
+    "category": "git",
+    "subcategory": "History",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Cómo deshacer un commit publicado sin reescribir el historial?",
+    "options": [
+      "git reset --hard",
+      "git clean",
+      "git revert",
+      "git stash"
+    ],
+    "correct_answer": 2,
+    "explanation": "revert crea un nuevo commit que invierte los cambios.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-016",
+    "category": "networking",
+    "subcategory": "ARP",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué resuelve ARP en una red IPv4 local?",
+    "options": [
+      "Nombre DNS a IP",
+      "IP a dirección MAC",
+      "Puerto a proceso",
+      "URL a certificado"
+    ],
+    "correct_answer": 1,
+    "explanation": "ARP resuelve direcciones IPv4 a direcciones de enlace local.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-017",
+    "category": "networking",
+    "subcategory": "TCP",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué protocolo proporciona un flujo de bytes confiable y ordenado?",
+    "options": [
+      "UDP",
+      "ARP",
+      "ICMP",
+      "TCP"
+    ],
+    "correct_answer": 3,
+    "explanation": "TCP proporciona entrega ordenada y retransmisión.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-018",
+    "category": "programming",
+    "subcategory": "REST",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué método HTTP se utiliza para recuperar una representación sin solicitar cambios de estado?",
+    "options": [
+      "POST",
+      "GET",
+      "PATCH",
+      "DELETE"
+    ],
+    "correct_answer": 1,
+    "explanation": "GET tiene semántica segura de lectura.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-019",
+    "category": "programming",
+    "subcategory": "HTTP",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué código indica creación exitosa de un recurso?",
+    "options": [
+      "201",
+      "404",
+      "500",
+      "401"
+    ],
+    "correct_answer": 0,
+    "explanation": "201 Created indica que se creó un recurso.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-020",
+    "category": "programming",
+    "subcategory": "OOP",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué concepto oculta detalles internos mediante una interfaz pública?",
+    "options": [
+      "Recursión",
+      "Encapsulación",
+      "Serialización",
+      "Concurrencia"
+    ],
+    "correct_answer": 1,
+    "explanation": "La encapsulación controla el acceso al estado y comportamiento interno.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-021",
+    "category": "software-architecture",
+    "subcategory": "SOLID",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué principio recomienda depender de abstracciones y no de implementaciones concretas?",
+    "options": [
+      "SRP",
+      "OCP",
+      "DIP",
+      "ISP"
+    ],
+    "correct_answer": 2,
+    "explanation": "Dependency Inversion Principle favorece abstracciones en las dependencias.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-022",
+    "category": "software-architecture",
+    "subcategory": "Patterns",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué patrón permite elegir un algoritmo intercambiable en tiempo de ejecución?",
+    "options": [
+      "Strategy",
+      "Singleton",
+      "Facade",
+      "Builder"
+    ],
+    "correct_answer": 0,
+    "explanation": "Strategy encapsula algoritmos detrás de una interfaz común.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-023",
+    "category": "cybersecurity",
+    "subcategory": "Secrets",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Dónde debería almacenarse una contraseña de base de datos usada por CI?",
+    "options": [
+      "README",
+      "Historial Git",
+      "Gestor de secretos con acceso restringido",
+      "Imagen Docker"
+    ],
+    "correct_answer": 2,
+    "explanation": "Un gestor de secretos limita exposición y facilita rotación.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-024",
+    "category": "cybersecurity",
+    "subcategory": "Access",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué significa privilegio mínimo?",
+    "options": [
+      "Todos son administradores",
+      "Permisos necesarios para la tarea",
+      "Acceso permanente",
+      "Desactivar auditoría"
+    ],
+    "correct_answer": 1,
+    "explanation": "Se conceden solo los permisos necesarios durante el tiempo necesario.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-025",
+    "category": "kubernetes",
+    "subcategory": "Health",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué probe determina si un Pod debe recibir tráfico de un Service?",
+    "options": [
+      "Liveness",
+      "Startup",
+      "Readiness",
+      "DNS"
+    ],
+    "correct_answer": 2,
+    "explanation": "Readiness indica si el contenedor está listo para recibir tráfico.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-026",
+    "category": "kubernetes",
+    "subcategory": "Workloads",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué recurso mantiene réplicas de una aplicación sin estado y gestiona actualizaciones?",
+    "options": [
+      "Secret",
+      "Deployment",
+      "ConfigMap",
+      "ServiceAccount"
+    ],
+    "correct_answer": 1,
+    "explanation": "Deployment gestiona ReplicaSets y actualizaciones declarativas.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-027",
+    "category": "azure",
+    "subcategory": "Identity",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué mecanismo evita almacenar credenciales para que una VM acceda a servicios Azure compatibles?",
+    "options": [
+      "Managed Identity",
+      "Public IP",
+      "Network Security Group",
+      "DNS Zone"
+    ],
+    "correct_answer": 0,
+    "explanation": "Managed Identity obtiene tokens sin guardar secretos en la aplicación.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-028",
+    "category": "gcp",
+    "subcategory": "Identity",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué mecanismo permite a una carga externa autenticarse sin claves permanentes de cuenta de servicio?",
+    "options": [
+      "Cloud CDN",
+      "Cloud NAT",
+      "Workload Identity Federation",
+      "Cloud DNS"
+    ],
+    "correct_answer": 2,
+    "explanation": "Workload Identity Federation intercambia identidades externas por credenciales temporales.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-029",
+    "category": "cognitive-tests",
+    "subcategory": "Series",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "¿Qué número sigue en la serie 3, 6, 12, 24?",
+    "options": [
+      "30",
+      "36",
+      "48",
+      "60"
+    ],
+    "correct_answer": 2,
+    "explanation": "Cada término duplica al anterior.",
+    "source": "original-practice"
+  },
+  {
+    "id": "Q-030",
+    "category": "cognitive-tests",
+    "subcategory": "Logic",
+    "difficulty": "foundational",
+    "language": "es",
+    "question": "Todos los servidores A tienen respaldo. X es un servidor A. ¿Qué se deduce?",
+    "options": [
+      "X tiene respaldo",
+      "X no tiene respaldo",
+      "X es el único servidor",
+      "No se puede concluir nada"
+    ],
+    "correct_answer": 0,
+    "explanation": "La regla universal se aplica a X.",
+    "source": "original-practice"
+  }
+]
